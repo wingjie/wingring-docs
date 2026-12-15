@@ -1,10 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Wingring</title>
+  <desc id="desc">An open geometric ring fused with a W and an outward wing tip.</desc>
   <defs>
-    <linearGradient id="wingring" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#4f69fd" />
-      <stop offset="100%" stop-color="#18cefe" />
+    <linearGradient id="wingring-gradient" x1="42" y1="218" x2="222" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.48" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#wingring)" />
-  <path d="M14 20 L22 20 L27 40 L32 24 L37 40 L42 20 L50 20 L42 48 L33 48 L29.5 37 L26 48 L17 48 Z" fill="#ffffff" fill-opacity="0.95" />
+  <g fill="none" stroke="url(#wingring-gradient)" stroke-width="22" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M177 56 A84 84 0 1 0 208 155"/>
+    <path d="M64 85 L100 154 L128 112 L156 154 L192 85"/>
+  </g>
+  <path d="M166 45 L225 42 L204 82 L184 69 Z" fill="url(#wingring-gradient)"/>
 </svg>
